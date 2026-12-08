@@ -358,7 +358,7 @@ export const PRODUCTS = [
     care: "Machine wash cold. Do not bleach. Air dry in shade.",
     inStock: true,
     isFeatured: true,
-  },,
+  },
   {
     id: "kfb-05",
     name: "Spider-Man Navy Graphic Tee & Long Pant Set",
@@ -383,7 +383,7 @@ export const PRODUCTS = [
     care: "Machine wash cold. Do not bleach. Air dry in shade.",
     inStock: true,
     isFeatured: true,
-  },,
+  },
   {
     id: "kfb-06",
     name: "New York Yellow Graphic Tee & Long Pant Set",
@@ -408,7 +408,7 @@ export const PRODUCTS = [
     care: "Machine wash cold. Do not bleach. Air dry in shade.",
     inStock: true,
     isFeatured: true,
-  },,
+  },
   {
     id: "kfb-07",
     name: "Drift Racing Red Graphic Tee & Long Pant Set",
@@ -433,7 +433,7 @@ export const PRODUCTS = [
     care: "Machine wash cold. Do not bleach. Air dry in shade.",
     inStock: true,
     isFeatured: true,
-  },,
+  },
   {
     id: "kfb-08",
     name: "Shell Club Teal Graphic Tee & Long Pant Set",
@@ -458,7 +458,7 @@ export const PRODUCTS = [
     care: "Machine wash cold. Do not bleach. Air dry in shade.",
     inStock: true,
     isFeatured: true,
-  },,
+  },
   {
     id: "kfb-09",
     name: "Roblox Red Graphic Tee & Long Pant Set",
@@ -483,7 +483,7 @@ export const PRODUCTS = [
     care: "Machine wash cold. Do not bleach. Air dry in shade.",
     inStock: true,
     isFeatured: true,
-  },,
+  },
   {
     id: "kfb-10",
     name: "Jurassic World Maroon Graphic Tee & Long Pant Set",
@@ -508,7 +508,7 @@ export const PRODUCTS = [
     care: "Machine wash cold. Do not bleach. Air dry in shade.",
     inStock: true,
     isFeatured: true,
-  },,
+  },
   {
     id: "kfb-11",
     name: "La Dolce Vita Pink Graphic Tee & Checkered Short Pant Set",
@@ -533,7 +533,7 @@ export const PRODUCTS = [
     care: "Machine wash cold. Do not bleach. Air dry in shade.",
     inStock: true,
     isFeatured: true,
-  },,
+  },
   {
     id: "kfb-01",
     name: "Cool Bear Magenta Graphic Tee & Striped Joggers Set",
@@ -560,7 +560,7 @@ export const PRODUCTS = [
     care: "Gentle machine wash cold. Do not bleach. Air dry in shade.",
     inStock: true,
     isFeatured: true,
-  },,
+  },
   {
     id: "kfb-02",
     name: "Snack Attack Dusty Rose Graphic Tee & Striped Pants Set",
@@ -587,7 +587,7 @@ export const PRODUCTS = [
     care: "Machine wash cold inside out with like colors. Line dry.",
     inStock: true,
     isFeatured: true,
-  },,
+  },
   {
     id: "kfb-03",
     name: "Cool Banana Red Graphic Tee & Striped Joggers Set",
@@ -614,7 +614,7 @@ export const PRODUCTS = [
     care: "Gentle cold cycle. Low tumble dry or air dry.",
     inStock: true,
     isFeatured: true,
-  },,
+  },
   {
     id: "kfb-04",
     name: "Build & Play Forest Green Tee & Striped Shorts Set",
